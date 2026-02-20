@@ -16,7 +16,7 @@ def predict_image(image_path):
 
 
     prediction = model.predict(img)
-    print(" This is definitly a 🐶Dog man!" if prediction[0][0] > 0.5 else "This is definitly a 🐱Cat bro!")
+    print(" This is definitly a 🐶Dog!" if prediction[0][0] > 0.5 else "This is definitly a 🐱Cat!")
 
 # Example usage
 predict_image('data/test_set/test_set/cats/cat.4428.jpg') 
